@@ -1,0 +1,11 @@
+name: insurance_env
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - pandas
+      - scikit-learn
+      - mlflow==2.19.0
+      - matplotlib
